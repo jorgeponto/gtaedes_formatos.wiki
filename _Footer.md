@@ -1,0 +1,1 @@
+[gtaedes](http://www.gtaedes.pt) - _copyright 2018_
